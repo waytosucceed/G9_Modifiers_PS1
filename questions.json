@@ -1,0 +1,185 @@
+{
+  "heading": "G9NL_Modifiers(MCQs)",
+  "topics": [
+    {
+      "heading": "Modifiers",
+      "questions": [
+
+  
+
+  {
+    "questionNo": 1,
+    "question": ["Identify the modifier in the following sentence:<br><b><i>\"The nervous student hesitantly raised her hand during the lecture.\"</i></b>"],
+    "options": [
+      { "text": "raised" },
+      { "text": "nervous" },
+      { "text": "student" },
+      { "text": "lecture" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which of the following sentences contains a misplaced modifier?"],
+    "options": [
+      { "text": "Barking furiously, the dog chased the intruder out of the yard." },
+      { "text": "She returned the book to the library with a torn cover." },
+      { "text": "Running along the beach, Maya spotted a dolphin in the distance." },
+      { "text": "Confused by the question, the student asked for clarification." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which of the following sentences contains a dangling modifier?"],
+    "options": [
+      { "text": "Turning the corner, she noticed the old bookshop was closed." },
+      { "text": "Exhausted after the marathon, James sat down on the pavement." },
+      { "text": "Having packed their bags, the journey finally began." },
+      { "text": "Nervous about the interview, Clara arrived fifteen minutes early." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Identify the misplaced modifier in the sentence below:<br><b><i>\"The chef almost prepared every dish on the menu before the guests arrived.\"</i></b>"],
+    "options": [
+      { "text": "before the guests arrived" },
+      { "text": "on the menu" },
+      { "text": "almost" },
+      { "text": "every" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which of the following sentences contains a correctly placed modifier?"],
+    "options": [
+      { "text": "She nearly waited for two hours outside the office." },
+      { "text": "Forgotten on the shelf, the librarian finally noticed the overdue book." },
+      { "text": "He gently placed the sleeping child back into the cot." },
+      { "text": "The detective, lying in the drawer, found the letter." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Pick the option that best explains why the following sentence contains a dangling modifier:<br><b><i>\"While reviewing the document, several errors were discovered.\"</i></b>"],
+    "options": [
+      { "text": "The modifier is placed too far from the verb." },
+      { "text": "The sentence lacks a logical subject who is reviewing the document." },
+      { "text": "The modifier should be placed at the end of the sentence." },
+      { "text": "The verb \"discovered\" is in the wrong tense." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which of the following correctly rewrites this sentence to fix the misplaced modifier?<br><b><i>\"He noticed a painting walking through the gallery with a golden frame.\"</i></b>"],
+    "options": [
+      { "text": "Walking through the gallery, the painting with a golden frame was noticed by him." },
+      { "text": "Walking through the gallery, he noticed a painting with a golden frame." },
+      { "text": "Walking through the gallery, a golden painting was noticed by he." },
+      { "text": "He noticed the gallery with the golden frame panting, walking through." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which of the following is the most effective revision of this sentence to avoid a dangling modifier? (Without dropping the modifier)<br><b><i>\"Rushing to meet the deadline, the report was submitted at the last minute.\"</i></b>"],
+    "options": [
+      { "text": "Rushing to meet the deadline, the report was finally submitted." },
+      { "text": "The report was submitted at the last minute, rushing to meet the deadline." },
+      { "text": "Rushing to meet the deadline, the team submitted the report at the last minute." },
+      { "text": "At the last minute, the report was submitted." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["The following sentence was written about a group of scientists conducting a field study. Which of the following is the most effective revision to fix the dangling modifier?<br><b><i>\"After collecting the samples, the laboratory received them for analysis.\"</i></b>"],
+    "options": [
+      { "text": "After collecting the samples, the analysis was conducted in the laboratory." },
+      { "text": "The laboratory received the samples after collecting them for analysis." },
+      { "text": "After collecting the samples, the scientists sent them to the laboratory for analysis." },
+      { "text": "Collected after the study, the laboratory received the samples for analysis." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which of the following is an example of a clause modifier?"],
+    "options": [
+      { "text": "trembling" },
+      { "text": "wearing a heavy coat" },
+      { "text": "a book to read" },
+      { "text": "which had no string" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["Complete the following sentence using the most appropriate word.<br><b><i>The engineer designed an ________ device that could purify water using only sunlight and recycled materials.</i></b>"],
+    "options": [
+      { "text": "Corpulent" },
+      { "text": "Covenant" },
+      { "text": "Ingenious" },
+      { "text": "Ingenuous" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["What is the meaning of the word Certitude?"],
+    "options": [
+      { "text": "A formal agreement between two parties" },
+      { "text": "Complete confidence or certainty about something" },
+      { "text": "Cleverness in solving problems" },
+      { "text": "A tendency to trust people too easily" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Complete the following sentence using the most suitable word.<br><b><i>The two neighbouring kingdoms signed a ________ promising peace and cooperation for the next fifty years.</i></b>"],
+    "options": [
+      { "text": "Certitude" },
+      { "text": "Corpulent" },
+      { "text": "Covenant" },
+      { "text": "Ingenuous" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["Which option best describes a corpulent person?"],
+    "options": [
+      { "text": "A person who is inventive and resourceful" },
+      { "text": "A person who is honest and straightforward" },
+      { "text": "A person who is overweight or stout" },
+      { "text": "A person who is absolutely certain about something" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["Complete the following sentence using the most appropriate word.<br><b><i>Because she was so ________, she believed every promise she heard and rarely questioned people's motives.</i></b>"],
+    "options": [
+      { "text": "Ingenuous" },
+      { "text": "Ingenious" },
+      { "text": "Corpulent" },
+      { "text": "Certitude" }
+    ],
+    "answer": 0
+  }
+
+
+
+]
+
+
+
+
+    }
+  ]
+}
